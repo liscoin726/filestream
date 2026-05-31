@@ -1,0 +1,9 @@
+{
+  "name": "filestream",
+  "version": "1.0.0",
+  "description": "Stream based file processing library",
+  "main": "src/index.js",
+  "keywords": ["file", "stream", "processing", "batch"],
+  "author": "liscoin726",
+  "license": "ISC"
+}
